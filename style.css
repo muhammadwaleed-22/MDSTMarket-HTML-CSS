@@ -1,0 +1,400 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    background-color: F7F7F3;
+}
+#txt{
+    text-align: center;
+    padding: 10px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.377);
+}
+#txt p{
+    font-size: small;
+}
+#logo{
+    display: flex;
+    justify-content: center;
+}
+#logo img{
+    padding: 0 0 20px 0px;
+    margin: 50px 0 30px 0;
+    width: 100px;
+    height: 100px;
+}
+#nav{
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+    position: sticky;
+    
+}
+#nav ul li{
+    list-style: none;
+    display: inline;
+    padding: 10px;
+}
+#nav ul li a{
+    text-decoration: none;
+    color: RGB(77, 77, 91);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.377);
+}
+#imgs{
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+    padding: 5%;
+}
+#leftimg img{
+    width: 700px;
+    height: 400px;
+}
+#rightimg img{
+    width: 350px;
+    height: 400px;
+}
+#txt-entry{
+    display: flex;
+    flex-flow: row;
+    margin-bottom: 50px;
+}
+#txxt{
+    font-size: small;
+    font-weight: 300;
+    font-size: 19px;
+    font-size: large;
+    padding-left: 5%;
+    color: rgba(0, 0, 0, 0.856);
+    margin: 50px 0px;
+}
+#search-item{
+    display: flex;
+    flex-flow: row;
+    width: 100%;
+}
+#entry-field{
+    padding: 10px 100px 10px 20px;
+    margin-left: 5%;
+}
+#btn{
+    background-color: RGB(48, 59, 67);
+    color: #fff; 
+    margin-left: 10px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 3px;
+    font-style: bold;
+}
+#social{
+    display: flex;
+    flex-flow: row;
+    justify-content: right;
+    margin-right: 100px;
+}
+#social img{
+    width: 15px;
+    height: 15px;
+    margin: 10px;
+}
+#footer{
+    border-top: 1px solid rgba(0, 0, 0, 0.377);
+    padding: 50px;
+}
+#footer p{
+    font-size: smaller;
+    color: rgba(0, 0, 0, 0.377);
+}
+#pics{
+    display: flex;
+    flex-direction: column; 
+    align-items: left;    
+    justify-content: center;
+    margin: 50px 180px;
+}
+#one{
+    width: 1000px;
+    height: 550px;
+    padding-bottom: 10px;
+}
+#two{
+    width: 1000px;
+    height: 550px;
+    padding-bottom: 10px;
+}
+#three{
+    width: 650px;
+    height: 800px;
+    padding-bottom: 10px;
+}
+#four{
+    width: 1000px;
+    height: 650px;
+    padding-bottom: 10px;
+}
+#five{
+    width: 650px;
+    height: 750px;
+    padding-bottom: 10px;
+}
+#six{
+    width: 650px;
+    height: 800px;
+    padding-bottom: 10px;
+}
+
+
+
+
+
+
+
+
+@media screen and (min-width: 500px) and (max-width: 600px) {
+  /* CSS rules to apply when the condition is true */
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    background-color: F7F7F3;
+}
+#logo{
+    display: flex;
+    justify-content: center;
+}
+#logo img{
+    padding: 0 0 20px 0px;
+    margin: 50px 0 30px 0;
+    width: 100px;
+    height: 100px;
+}
+#imgs{
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    padding: 5%;
+}
+#leftimg img{
+    width: 400px;
+    height: 250px;
+}
+#rightimg img{
+    width: 250px;
+    height: 200px;
+    margin: 5% 15%;
+}
+#pics{
+    display: flex;
+    flex-direction: column; 
+    align-items: left;    
+    justify-content: center;
+    margin: 0px;
+}
+#one{
+    width: 300px;
+    height: 270px;
+    padding-bottom: 10px;
+}
+#two{
+    width: 300px;
+    height: 270px;
+    padding-bottom: 10px;
+}
+#three{
+    width: 400px;
+    height: 600px;
+    padding-bottom: 10px;
+}
+#four{
+    width: 500px;
+    height: 320px;
+    padding-bottom: 10px;
+}
+#five{
+    width: 350px;
+    height: 550px;
+    padding-bottom: 10px;
+}
+#six{
+    width: 350px;
+    height: 400px;
+    padding-bottom: 10px;
+}
+#txt-entry{
+    display: flex;
+    flex-flow: column;
+    margin-bottom: 50px;
+}
+#social{
+    display: flex;
+    flex-flow: row;
+    justify-content: left;
+    margin: 15px 30px;
+}
+}
+
+
+@media screen and (min-width: 601px) and (max-width:800px){
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    background-color: F7F7F3;
+}
+#logo{
+    display: flex;
+    justify-content: center;
+}
+#logo img{
+    padding: 0 0 20px 0px;
+    margin: 50px 0 30px 0;
+    width: 100px;
+    height: 100px;
+}
+#imgs{
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    padding: 5%;
+}
+#leftimg img{
+    width: 600px;
+    height: 280px;
+}
+#rightimg img{
+    width: 380px;
+    height: 400px;
+}
+#pics{
+    display: flex;
+    flex-direction: column; 
+    align-items: left;    
+    justify-content: center;
+    margin: 50px;
+}
+#one{
+    width: 600px;
+    height: 330px;
+    padding-bottom: 10px;
+}
+#two{
+    width: 600px;
+    height: 330px;
+    padding-bottom: 10px;
+}
+#three{
+    width: 500px;
+    height: 700px;
+    padding-bottom: 10px;
+}
+#four{
+    width: 600px;
+    height: 420px;
+    padding-bottom: 10px;
+}
+#five{
+    width: 450px;
+    height: 650px;
+    padding-bottom: 10px;
+}
+#six{
+    width: 450px;
+    height: 500px;
+    padding-bottom: 10px;
+}
+#txt-entry{
+    display: flex;
+    flex-flow: column;
+    margin-bottom: 50px;
+}
+#social{
+    display: flex;
+    flex-flow: row;
+    justify-content: left;
+    margin: 15px 15px;
+}
+}
+
+@media screen and (min-width: 801px) and (max-width: 1200px){
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    background-color: F7F7F3;
+}
+#logo{
+    display: flex;
+    justify-content: center;
+}
+#logo img{
+    padding: 0 0 20px 0px;
+    margin: 50px 0 30px 0;
+    width: 100px;
+    height: 100px;
+}
+#imgs{
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+    padding: 5%;
+}
+#leftimg img{
+    width: 550px;
+    height: 350px;
+}
+#rightimg img{
+    width: 330px;
+    height: 350px;
+}
+#pics{
+    display: flex;
+    flex-direction: column; 
+    align-items: left;    
+    justify-content: center;
+    margin: 90px;
+}
+#one{
+    width: 800px;
+    height: 430px;
+    padding-bottom: 10px;
+}
+#two{
+    width: 800px;
+    height: 430px;
+    padding-bottom: 10px;
+}
+#three{
+    width: 600px;
+    height: 700px;
+    padding-bottom: 10px;
+}
+#four{
+    width: 800px;
+    height: 460px;
+    padding-bottom: 10px;
+}
+#five{
+    width: 600px;
+    height: 650px;
+    padding-bottom: 10px;
+}
+#six{
+    width: 600px;
+    height: 500px;
+    padding-bottom: 10px;
+}
+#txt-entry{
+    display: flex;
+    flex-flow: column;
+    margin-bottom: 50px;
+}
+#social{
+    display: flex;
+    flex-flow: row;
+    justify-content: left;
+    margin: 15px 45px;
+}   
+}
